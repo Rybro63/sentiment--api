@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.pkl
+*.egg-info/
+.env
+.venv/
+venv/
+dist/
+build/
+.pytest_cache/
+.DS_Store
+model/sentiment_model.pkl
+data/
+notebooks/.ipynb_checkpoints/
