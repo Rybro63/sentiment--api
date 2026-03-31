@@ -2,7 +2,7 @@
 
 A production-ready REST API that classifies text as **positive**, **negative**, or **uncertain** using a TF-IDF + Logistic Regression model trained on 25,000 IMDB movie reviews.
 
-**Live demo**: [your-app.onrender.com](https://your-app.onrender.com)
+**Live demo**: https://sentiment-api-dayn.onrender.com/
 
 ---
 
@@ -23,7 +23,7 @@ A production-ready REST API that classifies text as **positive**, **negative**, 
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/yourusername/sentiment-api
+git clone https://github.com/Rybro63/sentiment--api
 cd sentiment-api
 python -m venv venv
 source venv/bin/activate        # Windows: venv\Scripts\activate
